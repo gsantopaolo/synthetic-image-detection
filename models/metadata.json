@@ -1,0 +1,24 @@
+{
+  "training_date": "2025-12-16T13:14:40.505024",
+  "dataset": "CIFAKE (CIFAR-10 vs Stable Diffusion v1.4)",
+  "training_samples": 5000,
+  "validation_samples": 2000,
+  "metrics": {
+    "Raw Images": {
+      "Gradient": {
+        "auc": 0.7218137254901962,
+        "acc": 0.663
+      },
+      "FFT": {
+        "auc": 0.8263655462184873,
+        "acc": 0.7424999999999999
+      },
+      "CNN": {
+        "auc": 0.9645578231292518,
+        "acc": 0.7615
+      }
+    }
+  },
+  "python_version": "3.11.7 | packaged by conda-forge | (main, Dec 23 2023, 14:38:07) [Clang 16.0.6 ]",
+  "torch_version": "2.9.1"
+}
