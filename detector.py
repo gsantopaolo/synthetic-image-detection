@@ -8,13 +8,13 @@ Usage:
     python detector.py image.jpg
     
     # Process entire folder
-    python detector.py images_folder/
+    python3 detector.py test_images/
     
     # JSON output for automation (machine-readable)
-    python detector.py image.jpg --format json
+    python3 detector.py image.jpg --format json
     
     # Use specific detector (gradient, fft, cnn, or ensemble)
-    python detector.py image.jpg --model cnn
+    python3 detector.py image.jpg --model cnn
     
     # Custom threshold (default 0.5)
     python detector.py image.jpg --threshold 0.7
